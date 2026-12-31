@@ -355,5 +355,91 @@
             { "month": "Dec", "image": "pics/gr122025.gif", "alt": "Rainfall graph for December 2025", "csv": "rain122025.csv" }
         ],
         "yearTotal": { "image": "pics/gr2025.gif", "alt": "Total rainfall graph for 2025", "csv": "rain2025.csv" }
+    },
+    "2026": {
+        "months": [
+            { "month": "Jan", "image": "pics/gr012026.gif", "alt": "Rainfall graph for January 2026", "csv": "rain012026.csv" },
+            { "month": "Feb", "image": "pics/gr022026.gif", "alt": "Rainfall graph for February 2026", "csv": "rain022026.csv" },
+            { "month": "Mar", "image": "pics/gr032026.gif", "alt": "Rainfall graph for March 2026", "csv": "rain032026.csv" },
+            { "month": "Apr", "image": "pics/gr042026.gif", "alt": "Rainfall graph for April 2026", "csv": "rain042026.csv" },
+            { "month": "May", "image": "pics/gr052026.gif", "alt": "Rainfall graph for May 2026", "csv": "rain052026.csv" },
+            { "month": "Jun", "image": "pics/gr062026.gif", "alt": "Rainfall graph for June 2026", "csv": "rain062026.csv" },
+            { "month": "Jul", "image": "pics/gr072026.gif", "alt": "Rainfall graph for July 2026", "csv": "rain072026.csv" },
+            { "month": "Aug", "image": "pics/gr082026.gif", "alt": "Rainfall graph for August 2026", "csv": "rain082026.csv" },
+            { "month": "Sep", "image": "pics/gr092026.gif", "alt": "Rainfall graph for September 2026", "csv": "rain092026.csv" },
+            { "month": "Oct", "image": "pics/gr102026.gif", "alt": "Rainfall graph for October 2026", "csv": "rain102026.csv" },
+            { "month": "Nov", "image": "pics/gr112026.gif", "alt": "Rainfall graph for November 2026", "csv": "rain112026.csv" },
+            { "month": "Dec", "image": "pics/gr122026.gif", "alt": "Rainfall graph for December 2026", "csv": "rain122026.csv" }
+        ],
+        "yearTotal": { "image": "pics/gr2026.gif", "alt": "Total rainfall graph for 2026", "csv": "rain2026.csv" }
+    },
+    "2027": {
+        "months": [
+            { "month": "Jan", "image": "pics/gr012027.gif", "alt": "Rainfall graph for January 2027", "csv": "rain012027.csv" },
+            { "month": "Feb", "image": "pics/gr022027.gif", "alt": "Rainfall graph for February 2027", "csv": "rain022027.csv" },
+            { "month": "Mar", "image": "pics/gr032027.gif", "alt": "Rainfall graph for March 2027", "csv": "rain032027.csv" },
+            { "month": "Apr", "image": "pics/gr042027.gif", "alt": "Rainfall graph for April 2027", "csv": "rain042027.csv" },
+            { "month": "May", "image": "pics/gr052027.gif", "alt": "Rainfall graph for May 2027", "csv": "rain052027.csv" },
+            { "month": "Jun", "image": "pics/gr062027.gif", "alt": "Rainfall graph for June 2027", "csv": "rain062027.csv" },
+            { "month": "Jul", "image": "pics/gr072027.gif", "alt": "Rainfall graph for July 2027", "csv": "rain072027.csv" },
+            { "month": "Aug", "image": "pics/gr082027.gif", "alt": "Rainfall graph for August 2027", "csv": "rain082027.csv" },
+            { "month": "Sep", "image": "pics/gr092027.gif", "alt": "Rainfall graph for September 2027", "csv": "rain092027.csv" },
+            { "month": "Oct", "image": "pics/gr102027.gif", "alt": "Rainfall graph for October 2027", "csv": "rain102027.csv" },
+            { "month": "Nov", "image": "pics/gr112027.gif", "alt": "Rainfall graph for November 2027", "csv": "rain112027.csv" },
+            { "month": "Dec", "image": "pics/gr122027.gif", "alt": "Rainfall graph for December 2027", "csv": "rain122027.csv" }
+        ],
+        "yearTotal": { "image": "pics/gr2027.gif", "alt": "Total rainfall graph for 2027", "csv": "rain2027.csv" }
+    },
+    "2028": {
+        "months": [
+            { "month": "Jan", "image": "pics/gr012028.gif", "alt": "Rainfall graph for January 2028", "csv": "rain012028.csv" },
+            { "month": "Feb", "image": "pics/gr022028.gif", "alt": "Rainfall graph for February 2028", "csv": "rain022028.csv" },
+            { "month": "Mar", "image": "pics/gr032028.gif", "alt": "Rainfall graph for March 2028", "csv": "rain032028.csv" },
+            { "month": "Apr", "image": "pics/gr042028.gif", "alt": "Rainfall graph for April 2028", "csv": "rain042028.csv" },
+            { "month": "May", "image": "pics/gr052028.gif", "alt": "Rainfall graph for May 2028", "csv": "rain052028.csv" },
+            { "month": "Jun", "image": "pics/gr062028.gif", "alt": "Rainfall graph for June 2028", "csv": "rain062028.csv" },
+            { "month": "Jul", "image": "pics/gr072028.gif", "alt": "Rainfall graph for July 2028", "csv": "rain072028.csv" },
+            { "month": "Aug", "image": "pics/gr082028.gif", "alt": "Rainfall graph for August 2028", "csv": "rain082028.csv" },
+            { "month": "Sep", "image": "pics/gr092028.gif", "alt": "Rainfall graph for September 2028", "csv": "rain092028.csv" },
+            { "month": "Oct", "image": "pics/gr102028.gif", "alt": "Rainfall graph for October 2028", "csv": "rain102028.csv" },
+            { "month": "Nov", "image": "pics/gr112028.gif", "alt": "Rainfall graph for November 2028", "csv": "rain112028.csv" },
+            { "month": "Dec", "image": "pics/gr122028.gif", "alt": "Rainfall graph for December 2028", "csv": "rain122028.csv" }
+        ],
+        "yearTotal": { "image": "pics/gr2028.gif", "alt": "Total rainfall graph for 2028", "csv": "rain2028.csv" }
+    },
+    "2029": {
+        "months": [
+            { "month": "Jan", "image": "pics/gr012029.gif", "alt": "Rainfall graph for January 2029", "csv": "rain012029.csv" },
+            { "month": "Feb", "image": "pics/gr022029.gif", "alt": "Rainfall graph for February 2029", "csv": "rain022029.csv" },
+            { "month": "Mar", "image": "pics/gr032029.gif", "alt": "Rainfall graph for March 2029", "csv": "rain032029.csv" },
+            { "month": "Apr", "image": "pics/gr042029.gif", "alt": "Rainfall graph for April 2029", "csv": "rain042029.csv" },
+            { "month": "May", "image": "pics/gr052029.gif", "alt": "Rainfall graph for May 2029", "csv": "rain052029.csv" },
+            { "month": "Jun", "image": "pics/gr062029.gif", "alt": "Rainfall graph for June 2029", "csv": "rain062029.csv" },
+            { "month": "Jul", "image": "pics/gr072029.gif", "alt": "Rainfall graph for July 2029", "csv": "rain072029.csv" },
+            { "month": "Aug", "image": "pics/gr082029.gif", "alt": "Rainfall graph for August 2029", "csv": "rain082029.csv" },
+            { "month": "Sep", "image": "pics/gr092029.gif", "alt": "Rainfall graph for September 2029", "csv": "rain092029.csv" },
+            { "month": "Oct", "image": "pics/gr102029.gif", "alt": "Rainfall graph for October 2029", "csv": "rain102029.csv" },
+            { "month": "Nov", "image": "pics/gr112029.gif", "alt": "Rainfall graph for November 2029", "csv": "rain112029.csv" },
+            { "month": "Dec", "image": "pics/gr122029.gif", "alt": "Rainfall graph for December 2029", "csv": "rain122029.csv" }
+        ],
+        "yearTotal": { "image": "pics/gr2029.gif", "alt": "Total rainfall graph for 2029", "csv": "rain2029.csv" }
+    },
+    "2030": {
+        "months": [
+            { "month": "Jan", "image": "pics/gr012030.gif", "alt": "Rainfall graph for January 2030", "csv": "rain012030.csv" },
+            { "month": "Feb", "image": "pics/gr022030.gif", "alt": "Rainfall graph for February 2030", "csv": "rain022030.csv" },
+            { "month": "Mar", "image": "pics/gr032030.gif", "alt": "Rainfall graph for March 2030", "csv": "rain032030.csv" },
+            { "month": "Apr", "image": "pics/gr042030.gif", "alt": "Rainfall graph for April 2030", "csv": "rain042030.csv" },
+            { "month": "May", "image": "pics/gr052030.gif", "alt": "Rainfall graph for May 2030", "csv": "rain052030.csv" },
+            { "month": "Jun", "image": "pics/gr062030.gif", "alt": "Rainfall graph for June 2030", "csv": "rain062030.csv" },
+            { "month": "Jul", "image": "pics/gr072030.gif", "alt": "Rainfall graph for July 2030", "csv": "rain072030.csv" },
+            { "month": "Aug", "image": "pics/gr082030.gif", "alt": "Rainfall graph for August 2030", "csv": "rain082030.csv" },
+            { "month": "Sep", "image": "pics/gr092030.gif", "alt": "Rainfall graph for September 2030", "csv": "rain092030.csv" },
+            { "month": "Oct", "image": "pics/gr102030.gif", "alt": "Rainfall graph for October 2030", "csv": "rain102030.csv" },
+            { "month": "Nov", "image": "pics/gr112030.gif", "alt": "Rainfall graph for November 2030", "csv": "rain112030.csv" },
+            { "month": "Dec", "image": "pics/gr122030.gif", "alt": "Rainfall graph for December 2030", "csv": "rain122030.csv" }
+        ],
+        "yearTotal": { "image": "pics/gr2030.gif", "alt": "Total rainfall graph for 2030", "csv": "rain2030.csv" }
     }
+
 }
